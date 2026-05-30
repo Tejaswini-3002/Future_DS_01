@@ -15,27 +15,14 @@ Tools Used:
 * Data Cleaning & Transformation
 * Data Visualization
 
-## Dashboard Features
+Dashboard Features:
+* Provides a comprehensive overview of sales performance through key KPIs such as Total Sales, Net Revenue, and Average Order Value.
+* Tracks customer and order activity to help understand purchasing patterns and customer engagement.
+* Monitors sales trends over time, including Month-over-Month growth and revenue performance analysis.
+* Analyzes customer segments, payment methods, and discount strategies to identify factors influencing sales.
+* Visualizes delivery performance and regional sales distribution to support operational and market analysis.
+* Includes interactive filters and slicers, enabling users to explore data dynamically and gain deeper business insights. 📊🚀
 
-Sales Overview
-* Total Sales Revenue
-* Net Revenue
-* Average Order Value
-
-Customer & Order Analysis:
-* Total Orders
-* Total Customers
-* Customer Segment Analysis
-
-Sales Trend Analysis:
-* Month-over-Month Sales Growth
-* Revenue Performance Tracking
-
-Business Insights:
-* Payment Method Analysis
-* Product Discount Analysis
-* Delivery Performance Monitoring
-* Geographic Sales Distribution
 
 Key Learnings:
 Through this project, I gained practical experience in:
